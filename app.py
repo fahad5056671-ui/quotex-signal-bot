@@ -10,8 +10,8 @@ st.caption("RSI + EMA | 1-minute strategy | Signal-only")
 
 st.warning("এটি পরীক্ষামূলক সিগন্যাল টুল, আর্থিক পরামর্শ নয়। সিগন্যাল লাভের নিশ্চয়তা দেয় না।")
 
-uploaded = st.file_uploader("Upload EUR/USD candle CSV", type=["csv"])
- def calculate_signals(df):
+uploaded = st.file_uploader("Upload EUR/USD candle CSV", type=["csv"]) 
+def calculate_signals(df):
     df.columns = [str(c).lower().strip() for c in df.columns]
 
     if "close" not in df.columns:
